@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Farm Portal</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
+
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-flower3 me-2"></i>Digital Farm Portal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#"><i class="bi bi-house-door"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="my_farm.html"><i class="bi bi-truck"></i> My Farms</a></li>
+          <li class="nav-item"><a class="nav-link" href="disease.html"><i class="bi bi-virus"></i> Disease Cases</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="bi bi-bar-chart"></i> Dashboard</a>
+          </li>
+          <li class="nav-item">
+
+          </li>
+        </ul>
+
+        
+
+        
+        <div class="ms-3 d-flex align-items-center">
+          <select class="form-select form-select-sm me-2" id="langSelect">
+            <option selected>English</option>
+            <option>हिंदी</option>
+          </select>
+          <!-- <button class="btn btn-light btn-sm" id="loginBtn"><i class="bi bi-person"></i> Login</button> -->
+          <!--<div><i class="bi bi-box-arrow-in-right"></i>  Login icon 
+          <a href="login.html" class="login-btn">login</a></div>-->
+          <!-- Bootstrap Icons link -->
+
+  
+          <a href="login.html" class="btn btn-success">
+         <i class="bi bi-box-arrow-in-right"></i> Login
+         </a>
+
+          
+           <style>
+            .login-btn{
+              display: inline-block;
+              padding: 4px 8px;
+              background-color: none;
+              color: rgb(0, 4, 7);
+              text-decoration: none;
+              border-radius: 5px;
+              font-weight:none;
+            }
+            .login-btn:hover{
+              background-color: rgb(210, 210, 218);
+            }
+           </style>
+          
+        </div>
+
+      </div>
+    </div>
+
+
+
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section text-center p-5">
+    <div class="container">
+      <h1 class="fw-bold text-success">Welcome to Digital Farm Management Portal</h1>
+      <p class="text-muted">Comprehensive disease surveillance and farm management for pig and poultry farms</p>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm p-3">
+            <div class="card-body">
+              <div class="fs-1">🐷</div>
+              <h5 class="fw-bold mt-2">Pig Farms</h5>
+              <p>Monitor swine health and disease patterns</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm p-3">
+            <div class="card-body">
+              <div class="fs-1">🐔</div>
+              <h5 class="fw-bold mt-2">Poultry Farms</h5>
+              <p>Track poultry diseases and egg production</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm p-3">
+            <div class="card-body">
+              <div class="fs-1">💰</div>
+              <h5 class="fw-bold mt-2">Financial Tracking</h5>
+              <p>Calculate treatment costs and losses</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="custom-footer text-center p-4">
+  <div class="footer-content">
+    <p class="mb-0">&copy; 2025 Digital Farm Portal | Biosecurity in Pig & Poultry Farms</p>
+    <div class="footer-links">
+
+      
+      <a href="#" class="footer-link">Privacy Policy</a> | 
+      <a href="#" class="footer-link">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+  <script src="language.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Language</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+  <h2 class="text-center">🌐 Select Language</h2>
+  <p class="text-center">Choose your preferred language for the portal:</p>
+
+  <div class="d-flex justify-content-center mt-4">
+    <select id="languageSelect" class="form-select w-50">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी (Hindi)</option>
+      <option value="mr">मराठी (Marathi)</option>
+      <option value="kn">ಕನ್ನಡ (Kannada)</option>
+      <option value="te">తెలుగు (Telugu)</option>
+    </select>
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn btn-primary" onclick="changeLanguage()">Apply</button>
+  </div>
+</div>
+
+<script src="language.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(to right, #f9f9f9, #e6f7f1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero-section {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer Styles */
+.custom-footer {
+  background-color: #1b6d2f; /* Match the navbar's dark green */
+  color: #f8f9fa;
+  border-top: 2px solid #4caf50; /* Light green border for separation */
+  margin-top: 80px;
+}
+
+.custom-footer .footer-content {
+  padding: 1.5rem 2rem; /* Space out the footer content */
+}
+
+.custom-footer .footer-content p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.custom-footer .footer-links {
+  margin-top: 10px;
+}
+
+.custom-footer .footer-link {
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.custom-footer .footer-link:hover {
+  color: #4caf50; /* Green color on hover to match navbar */
+}
+
+.custom-footer .footer-link:active {
+  color: #28a745; /* Slightly darker green when clicked */
+}

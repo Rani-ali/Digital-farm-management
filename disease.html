@@ -1,0 +1,367 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disease Cases - Digital Farm Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      background: linear-gradient(to right, #f0f9ff, #e0f7fa);
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      margin-top: 40px;
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    .card-header {
+      font-weight: bold;
+      font-size: 1.2rem;
+      background: #2e7d32;
+      color: white;
+    }
+    .btn-add {
+      background: #2e7d32;
+      color: white;
+    }
+    .btn-add:hover {
+      background: #1b5e20;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  Navbar
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">🌾 Digital Farm Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="myfarms.html">🚜 My Farms</a></li>
+          <li class="nav-item"><a class="nav-link active" href="disease.html">🧪 Disease Cases</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">📊 Dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  Disease Cases Section
+  <div class="container">
+    <div class="card">
+      <div class="card-header">🧪 Report Disease Cases</div>
+      <div class="card-body">
+        <form id="diseaseForm" class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Farm Name</label>
+            <input type="text" class="form-control" id="farmName" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Animal Type</label>
+            <select class="form-select" id="animalType" required>
+              <option value="">Select</option>
+              <option value="Pig">Pig</option>
+              <option value="Poultry">Poultry</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Disease Name</label>
+            <input type="text" class="form-control" id="diseaseName" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Cases Detected</label>
+            <input type="number" class="form-control" id="casesDetected" min="1" required>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-add">➕ Add Case</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    Table to Display Disease Cases
+    <div class="card mt-4">
+      <div class="card-header">📋 Recorded Disease Cases</div>
+      <div class="card-body">
+        <table class="table table-bordered table-hover" id="diseaseTable">
+          <thead class="table-success">
+            <tr>
+              <th>Farm Name</th>
+              <th>Animal Type</th>
+              <th>Disease</th>
+              <th>Cases</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            Data will be inserted here
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const diseaseForm = document.getElementById("diseaseForm");
+    const diseaseTableBody = document.querySelector("#diseaseTable tbody");
+
+    diseaseForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const farmName = document.getElementById("farmName").value;
+      const animalType = document.getElementById("animalType").value;
+      const diseaseName = document.getElementById("diseaseName").value;
+      const casesDetected = document.getElementById("casesDetected").value;
+
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${farmName}</td>
+        <td>${animalType}</td>
+        <td>${diseaseName}</td>
+        <td>${casesDetected}</td>
+        <td><button class="btn btn-sm btn-danger delete-btn">Delete</button></td>
+      `;
+      diseaseTableBody.appendChild(row);
+
+      // Clear form
+      diseaseForm.reset();
+    });
+
+    // Delete row
+    document.addEventListener("click", function(e) {
+      if (e.target.classList.contains("delete-btn")) {
+        e.target.closest("tr").remove();
+      }
+    });
+  </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disease Cases - Digital Farm Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      background: linear-gradient(to right, #f0f9ff, #e0f7fa);
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      margin-top: 40px;
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    .card-header {
+      font-weight: bold;
+      font-size: 1.2rem;
+      background: #2e7d32;
+      color: white;
+    }
+    .btn-add {
+      background: #2e7d32;
+      color: white;
+    }
+    .btn-add:hover {
+      background: #1b5e20;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html" data-key="title">🌾 Digital Farm Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" data-key="home">🏠 Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="myfarms.html" data-key="farms">🚜 My Farms</a></li>
+          <li class="nav-item"><a class="nav-link active" href="disease.html" data-key="disease">🧪 Disease Cases</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html" data-key="dashboard">📊 Dashboard</a></li>
+        </ul>
+        <!-- Language Dropdown -->
+        <select id="languageSelect" class="form-select ms-3" style="width:150px;">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Disease Cases Section -->
+  <div class="container">
+    <div class="card">
+      <div class="card-header" data-key="reportDisease">🧪 Report Disease Cases</div>
+      <div class="card-body">
+        <form id="diseaseForm" class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label" data-key="farmName">Farm Name</label>
+            <input type="text" class="form-control" id="farmName" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-key="animalType">Animal Type</label>
+            <select class="form-select" id="animalType" required>
+              <option value="" data-key="select">Select</option>
+              <option value="Pig" data-key="pig">Pig</option>
+              <option value="Poultry" data-key="poultry">Poultry</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-key="diseaseName">Disease Name</label>
+            <input type="text" class="form-control" id="diseaseName" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-key="casesDetected">Cases Detected</label>
+            <input type="number" class="form-control" id="casesDetected" min="1" required>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-add" data-key="addCase">➕ Add Case</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Table to Display Disease Cases -->
+    <div class="card mt-4">
+      <div class="card-header" data-key="recordedCases">📋 Recorded Disease Cases</div>
+      <div class="card-body">
+        <table class="table table-bordered table-hover" id="diseaseTable">
+          <thead class="table-success">
+            <tr>
+              <th data-key="farmName">Farm Name</th>
+              <th data-key="animalType">Animal Type</th>
+              <th data-key="diseaseName">Disease</th>
+              <th data-key="cases">Cases</th>
+              <th data-key="action">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Data will be inserted here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const diseaseForm = document.getElementById("diseaseForm");
+    const diseaseTableBody = document.querySelector("#diseaseTable tbody");
+    const languageSelect = document.getElementById("languageSelect");
+
+    // Translations
+    const translations = {
+      en: {
+        title: "🌾 Digital Farm Portal",
+        home: "🏠 Home",
+        farms: "🚜 My Farms",
+        disease: "🧪 Disease Cases",
+        dashboard: "📊 Dashboard",
+        reportDisease: "🧪 Report Disease Cases",
+        farmName: "Farm Name",
+        animalType: "Animal Type",
+        select: "Select",
+        pig: "Pig",
+        poultry: "Poultry",
+        diseaseName: "Disease Name",
+        casesDetected: "Cases Detected",
+        addCase: "➕ Add Case",
+        recordedCases: "📋 Recorded Disease Cases",
+        cases: "Cases",
+        action: "Action",
+        delete: "Delete"
+      },
+      hi: {
+        title: "🌾 डिजिटल फार्म पोर्टल",
+        home: "🏠 होम",
+        farms: "🚜 मेरे फार्म",
+        disease: "🧪 बीमारी के मामले",
+        dashboard: "📊 डैशबोर्ड",
+        reportDisease: "🧪 बीमारी के मामले दर्ज करें",
+        farmName: "फार्म का नाम",
+        animalType: "पशु का प्रकार",
+        select: "चुनें",
+        pig: "सुअर",
+        poultry: "पोल्ट्री",
+        diseaseName: "बीमारी का नाम",
+        casesDetected: "पाए गए मामले",
+        addCase: "➕ मामला जोड़ें",
+        recordedCases: "📋 दर्ज बीमारी के मामले",
+        cases: "मामले",
+        action: "कार्रवाई",
+        delete: "हटाएँ"
+      }
+    };
+
+    // Change language function
+    function changeLanguage(lang) {
+      document.querySelectorAll("[data-key]").forEach(el => {
+        const key = el.getAttribute("data-key");
+        el.textContent = translations[lang][key];
+      });
+
+      // Update table existing rows
+      document.querySelectorAll("#diseaseTable tbody tr").forEach(row => {
+        const deleteBtn = row.querySelector(".delete-btn");
+        if (deleteBtn) deleteBtn.textContent = translations[lang].delete;
+      });
+    }
+
+    // Dropdown listener
+    languageSelect.addEventListener("change", function() {
+      changeLanguage(this.value);
+    });
+
+    // Add case
+    diseaseForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const farmName = document.getElementById("farmName").value;
+      const animalType = document.getElementById("animalType").value;
+      const diseaseName = document.getElementById("diseaseName").value;
+      const casesDetected = document.getElementById("casesDetected").value;
+
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${farmName}</td>
+        <td>${animalType}</td>
+        <td>${diseaseName}</td>
+        <td>${casesDetected}</td>
+        <td><button class="btn btn-sm btn-danger delete-btn">${translations[languageSelect.value].delete}</button></td>
+      `;
+      diseaseTableBody.appendChild(row);
+
+      // Clear form
+      diseaseForm.reset();
+    });
+
+    // Delete row
+    document.addEventListener("click", function(e) {
+      if (e.target.classList.contains("delete-btn")) {
+        e.target.closest("tr").remove();
+      }
+    });
+
+    // Load default language English
+    changeLanguage("en");
+  </script>
+</body>
+</html>
+
